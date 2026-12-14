@@ -1,0 +1,13 @@
+# Исходные данные и предсказания
+*.csv
+*.zip
+data_raw/
+work/
+
+# Локальные эксперименты
+swarm*.md
+REPORT.md
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
